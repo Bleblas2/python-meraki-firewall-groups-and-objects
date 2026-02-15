@@ -1,0 +1,23 @@
+# Format: value[,custom_name]
+# Lines starting with # are ignored.
+
+# Single IPv4 hosts
+192.168.10.10
+10.0.5.21,Finance_Printer
+172.16.100.50,AD_DNS_01
+
+# IPv4 networks (CIDR)
+10.10.0.0/24,Branch_Warsaw_LAN
+10.20.30.0/27,DMZ_Segment_A
+172.18.0.0/16,Datacenter_Internal
+
+# FQDN / hostnames
+vpn.example.com
+mail.example.com,Mail_Gateway
+api.prod.example.net,Production_API
+files.eu.example.org,EU_File_Server
+
+# Mixed examples
+192.168.200.0/25,IoT_Network
+db01.internal.example.com,Database_Primary
+203.0.113.44,Public_Service_IP
